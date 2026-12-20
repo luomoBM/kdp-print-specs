@@ -1,0 +1,6 @@
+minPages,maxPages,label,insideGutterIn,outsideNoBleedIn,outsideWithBleedIn
+24,150,24–150 pages,0.375,0.25,0.375
+151,300,151–300 pages,0.5,0.25,0.375
+301,500,301–500 pages,0.625,0.25,0.375
+501,700,501–700 pages,0.75,0.25,0.375
+701,828,701–828 pages,0.875,0.25,0.375

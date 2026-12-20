@@ -1,0 +1,6 @@
+id,label,shortLabel,ppi,thicknessIn,thicknessMm,minPagesPb,maxPagesPb,minPagesHc,maxPagesHc
+white,50lb White (444 PPI),50lb White,444,0.002252,0.0572,18,1200,18,840
+cream,50lb Crème (400 PPI),50lb Crème,400,0.0025,0.0635,18,1200,18,840
+standard_color,50lb White Color (444 PPI),50lb Color,444,0.002252,0.0572,18,1200,18,840
+premium_color,70lb White Color (426 PPI),70lb White Color,426,0.002347,0.0596,18,1200,18,840
+groundwood,38lb Groundwood (425 PPI),38lb Groundwood,425,0.00235,0.0597,18,1200,18,840

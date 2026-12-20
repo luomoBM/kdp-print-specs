@@ -1,0 +1,17 @@
+id,label,widthIn,heightIn,widthMm,heightMm,sizeClass,hardcoverSupported,commonUse,white_min,white_max,cream_min,cream_max,standard_color_min,standard_color_max,premium_color_min,premium_color_max,groundwood_min,groundwood_max
+5x8,5 × 8 in,5,8,127,203.2,regular,False,"Novellas, pocket fiction, poetry",24,828,24,776,72,600,24,828,24,812
+5.06x7.81,5.06 × 7.81 in,5.06,7.81,128.52,198.37,regular,False,UK B-format trade fiction,24,828,24,776,72,600,24,828,24,812
+5.25x8,5.25 × 8 in,5.25,8,133.35,203.2,regular,False,"Romance, thriller, mystery novels",24,828,24,776,72,600,24,828,24,812
+5.5x8.5,5.5 × 8.5 in,5.5,8.5,139.7,215.9,regular,True,"Digest fiction, memoir, devotional",24,828,24,776,72,600,24,828,24,812
+6x9,6 × 9 in,6,9,152.4,228.6,regular,True,US trade paperback standard (most popular),24,828,24,776,72,600,24,828,24,812
+6.14x9.21,6.14 × 9.21 in,6.14,9.21,155.96,233.93,large,True,Royal octavo nonfiction & academic,24,828,24,776,72,600,24,828,24,812
+6.69x9.61,6.69 × 9.61 in,6.69,9.61,169.93,244.09,large,False,"Pin-up, manga, technical guides",24,828,24,776,72,600,24,828,24,812
+7x10,7 × 10 in,7,10,177.8,254,large,True,"Textbooks, manuals, craft guides",24,828,24,776,72,600,24,828,24,812
+7.44x9.69,7.44 × 9.69 in,7.44,9.69,188.98,246.13,large,False,Crown quarto illustrated nonfiction,24,828,24,776,72,600,24,828,24,812
+7.5x9.25,7.5 × 9.25 in,7.5,9.25,190.5,234.95,large,False,"Cookbooks, study workbooks",24,828,24,776,72,600,24,828,24,812
+8x10,8 × 10 in,8,10,203.2,254,large,False,"Photography, children’s picture books",24,828,24,776,72,600,24,828,24,812
+8.25x6,8.25 × 6 in,8.25,6,209.55,152.4,large,False,Landscape picture & coffee-table books,24,800,24,750,72,600,24,800,24,812
+8.25x8.25,8.25 × 8.25 in,8.25,8.25,209.55,209.55,large,False,Square children’s & art books,24,800,24,750,72,600,24,800,24,812
+8.5x8.5,8.5 × 8.5 in,8.5,8.5,215.9,215.9,large,False,"Bold & Easy coloring books, square kids",24,590,24,550,72,600,24,590,24,578
+8.5x11,8.5 × 11 in,8.5,11,215.9,279.4,large,False,"Puzzle books, workbooks, planners, coloring",24,590,24,550,72,600,24,590,24,578
+8.27x11.69,8.27 × 11.69 in,8.27,11.69,210.06,296.93,large,False,International A4 workbooks & manuals,24,780,24,730,,,24,590,24,812

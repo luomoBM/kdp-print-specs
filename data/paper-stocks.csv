@@ -1,0 +1,6 @@
+id,label,inkCategory,thicknessIn,thicknessMm,defaultMinPages,defaultMaxPages,hardcoverSupported
+white,White Paper (B&W),bw,0.002252,0.0572,24,828,True
+cream,Cream Paper (B&W),bw,0.0025,0.0635,24,776,True
+standard_color,Standard Color (White),standard_color,0.002252,0.0572,72,600,False
+premium_color,Premium Color (White),premium_color,0.002347,0.0596,24,828,True
+groundwood,Groundwood Paper (B&W),bw,0.00235,0.0596,24,812,False

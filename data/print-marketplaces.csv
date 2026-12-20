@@ -1,0 +1,9 @@
+code,domain,label,currency,symbol,decimals,pbThreshold50Max,pbThreshold60Min,hcThreshold50Max,hcThreshold60Min,maxListPrice,hardcoverSupported,expandedDistributionSupported
+US,amazon.com,Amazon.com (US),USD,$,2,9.98,9.99,9.98,9.99,250,True,True
+EU,amazon.de,Amazon EU (DE/FR/IT/ES/NL/IE/BE),EUR,€,2,9.98,9.99,9.98,9.99,250,True,False
+UK,amazon.co.uk,Amazon.co.uk (UK),GBP,£,2,7.98,7.99,7.98,7.99,250,True,True
+CA,amazon.ca,Amazon.ca (Canada),CAD,C$,2,13.98,13.99,13.98,13.99,350,False,False
+AU,amazon.com.au,Amazon.com.au (Australia),AUD,A$,2,13.98,13.99,13.98,13.99,350,False,False
+JP,amazon.co.jp,Amazon.co.jp (Japan),JPY,¥,0,999,1000,999,1000,30000,False,False
+PL,amazon.pl,Amazon.pl (Poland),PLN,zł,2,39,40,39,40,1200,True,False
+SE,amazon.se,Amazon.se (Sweden),SEK,kr,2,109,110,98,99,2500,True,False

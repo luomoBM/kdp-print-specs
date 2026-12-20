@@ -1,0 +1,1415 @@
+{
+  "schemaVersion": "1.0.0",
+  "verifiedDate": "2026-12-20",
+  "publisher": {
+    "name": "KDPFit",
+    "url": "https://kdpfit.com/",
+    "documentationUrl": "https://kdpfit.com/kdp-data",
+    "datasetUrl": "https://kdpfit.com/kdp-specs.json",
+    "independenceNotice": "KDPFit.com is an independent publishing tool and is not affiliated with, endorsed by, or sponsored by Amazon.com, Inc., Kindle Direct Publishing (KDP), or IngramSpark."
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attributionText": "KDPFit Open KDP Print Specifications (2026-12-20), https://kdpfit.com/kdp-data, licensed under CC BY 4.0."
+  },
+  "primarySources": [
+    {
+      "topicId": "G201953020",
+      "title": "Create a Paperback Cover",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G201953020"
+    },
+    {
+      "topicId": "G201857950",
+      "title": "Paperback Submission Guidelines",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G201857950"
+    },
+    {
+      "topicId": "GVBQ3CMEQW3W2VL6",
+      "title": "Set Trim Size, Bleed, and Margins",
+      "url": "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6"
+    },
+    {
+      "topicId": "GDTKFJPNQCBTMRV6",
+      "title": "Create a Hardcover Cover",
+      "url": "https://kdp.amazon.com/en_US/help/topic/GDTKFJPNQCBTMRV6"
+    },
+    {
+      "topicId": "G201834330",
+      "title": "Paperback Royalty",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G201834330"
+    },
+    {
+      "topicId": "G77F3WPD3KQLJTFS",
+      "title": "Hardcover Royalty",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G77F3WPD3KQLJTFS"
+    },
+    {
+      "topicId": "G201834340",
+      "title": "Paperback Printing Cost",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G201834340"
+    },
+    {
+      "topicId": "GHT976ZKSKUXBB6H",
+      "title": "Hardcover Printing Cost",
+      "url": "https://kdp.amazon.com/en_US/help/topic/GHT976ZKSKUXBB6H"
+    },
+    {
+      "topicId": "G200634560",
+      "title": "eBook List Price Requirements",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634560"
+    },
+    {
+      "topicId": "G200634500",
+      "title": "eBook Delivery Costs",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200634500"
+    },
+    {
+      "topicId": "G202172740",
+      "title": "Create a Book (Weekly Title Limits)",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G202172740"
+    },
+    {
+      "topicId": "G200672390",
+      "title": "Content Guidelines (AI-Generated Content Disclosure)",
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200672390"
+    }
+  ],
+  "units": {
+    "inchesToMm": 25.4,
+    "printDpi": 300,
+    "pointsPerInch": 72
+  },
+  "kdpPrintGeometry": {
+    "paperback": {
+      "outerBleedIn": 0.125,
+      "liveElementMarginIn": 0.25,
+      "innerSafeMarginIn": 0.125,
+      "spineTextMinPages": 79,
+      "spineMarginEachSideIn": 0.0625,
+      "minReadableSpineFontPt": 7,
+      "regularTrimMaxWidthIn": 6.12,
+      "regularTrimMaxHeightIn": 9,
+      "customBounds": {
+        "minWidthIn": 4,
+        "maxWidthIn": 8.5,
+        "minHeightIn": 6,
+        "maxHeightIn": 11.69
+      },
+      "coverFormulas": {
+        "spineWidthIn": "pageCount * paperSpec.thicknessIn",
+        "coverWidthIn": "(2 * trimWidthIn) + spineWidthIn + (2 * outerBleedIn)",
+        "coverHeightIn": "trimHeightIn + (2 * outerBleedIn)",
+        "interiorBleedWidthIn": "trimWidthIn + outerBleedIn (3-sided outer only)",
+        "interiorBleedHeightIn": "trimHeightIn + (2 * outerBleedIn)"
+      },
+      "barcodeBox": {
+        "widthIn": 2,
+        "heightIn": 1.2,
+        "clearanceFromEdgesAndSpineIn": 0.25
+      },
+      "trimCount": 16,
+      "trims": [
+        {
+          "id": "5x8",
+          "label": "5 × 8 in",
+          "widthIn": 5,
+          "heightIn": 8,
+          "widthMm": 127,
+          "heightMm": 203.2,
+          "sizeClass": "regular",
+          "hardcoverSupported": false,
+          "commonUse": "Novellas, pocket fiction, poetry",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "5.06x7.81",
+          "label": "5.06 × 7.81 in",
+          "widthIn": 5.06,
+          "heightIn": 7.81,
+          "widthMm": 128.52,
+          "heightMm": 198.37,
+          "sizeClass": "regular",
+          "hardcoverSupported": false,
+          "commonUse": "UK B-format trade fiction",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "5.25x8",
+          "label": "5.25 × 8 in",
+          "widthIn": 5.25,
+          "heightIn": 8,
+          "widthMm": 133.35,
+          "heightMm": 203.2,
+          "sizeClass": "regular",
+          "hardcoverSupported": false,
+          "commonUse": "Romance, thriller, mystery novels",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "5.5x8.5",
+          "label": "5.5 × 8.5 in",
+          "widthIn": 5.5,
+          "heightIn": 8.5,
+          "widthMm": 139.7,
+          "heightMm": 215.9,
+          "sizeClass": "regular",
+          "hardcoverSupported": true,
+          "commonUse": "Digest fiction, memoir, devotional",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "6x9",
+          "label": "6 × 9 in",
+          "widthIn": 6,
+          "heightIn": 9,
+          "widthMm": 152.4,
+          "heightMm": 228.6,
+          "sizeClass": "regular",
+          "hardcoverSupported": true,
+          "commonUse": "US trade paperback standard (most popular)",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "6.14x9.21",
+          "label": "6.14 × 9.21 in",
+          "widthIn": 6.14,
+          "heightIn": 9.21,
+          "widthMm": 155.96,
+          "heightMm": 233.93,
+          "sizeClass": "large",
+          "hardcoverSupported": true,
+          "commonUse": "Royal octavo nonfiction & academic",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "6.69x9.61",
+          "label": "6.69 × 9.61 in",
+          "widthIn": 6.69,
+          "heightIn": 9.61,
+          "widthMm": 169.93,
+          "heightMm": 244.09,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Pin-up, manga, technical guides",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "7x10",
+          "label": "7 × 10 in",
+          "widthIn": 7,
+          "heightIn": 10,
+          "widthMm": 177.8,
+          "heightMm": 254,
+          "sizeClass": "large",
+          "hardcoverSupported": true,
+          "commonUse": "Textbooks, manuals, craft guides",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "7.44x9.69",
+          "label": "7.44 × 9.69 in",
+          "widthIn": 7.44,
+          "heightIn": 9.69,
+          "widthMm": 188.98,
+          "heightMm": 246.13,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Crown quarto illustrated nonfiction",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "7.5x9.25",
+          "label": "7.5 × 9.25 in",
+          "widthIn": 7.5,
+          "heightIn": 9.25,
+          "widthMm": 190.5,
+          "heightMm": 234.95,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Cookbooks, study workbooks",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "8x10",
+          "label": "8 × 10 in",
+          "widthIn": 8,
+          "heightIn": 10,
+          "widthMm": 203.2,
+          "heightMm": 254,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Photography, children’s picture books",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 828
+            },
+            "cream": {
+              "min": 24,
+              "max": 776
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 828
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "8.25x6",
+          "label": "8.25 × 6 in",
+          "widthIn": 8.25,
+          "heightIn": 6,
+          "widthMm": 209.55,
+          "heightMm": 152.4,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Landscape picture & coffee-table books",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 800
+            },
+            "cream": {
+              "min": 24,
+              "max": 750
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 800
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "8.25x8.25",
+          "label": "8.25 × 8.25 in",
+          "widthIn": 8.25,
+          "heightIn": 8.25,
+          "widthMm": 209.55,
+          "heightMm": 209.55,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Square children’s & art books",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 800
+            },
+            "cream": {
+              "min": 24,
+              "max": 750
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 800
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        },
+        {
+          "id": "8.5x8.5",
+          "label": "8.5 × 8.5 in",
+          "widthIn": 8.5,
+          "heightIn": 8.5,
+          "widthMm": 215.9,
+          "heightMm": 215.9,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Bold & Easy coloring books, square kids",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 590
+            },
+            "cream": {
+              "min": 24,
+              "max": 550
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 590
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 578
+            }
+          }
+        },
+        {
+          "id": "8.5x11",
+          "label": "8.5 × 11 in",
+          "widthIn": 8.5,
+          "heightIn": 11,
+          "widthMm": 215.9,
+          "heightMm": 279.4,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "Puzzle books, workbooks, planners, coloring",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 590
+            },
+            "cream": {
+              "min": 24,
+              "max": 550
+            },
+            "standard_color": {
+              "min": 72,
+              "max": 600
+            },
+            "premium_color": {
+              "min": 24,
+              "max": 590
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 578
+            }
+          }
+        },
+        {
+          "id": "8.27x11.69",
+          "label": "8.27 × 11.69 in",
+          "widthIn": 8.27,
+          "heightIn": 11.69,
+          "widthMm": 210.06,
+          "heightMm": 296.93,
+          "sizeClass": "large",
+          "hardcoverSupported": false,
+          "commonUse": "International A4 workbooks & manuals",
+          "pageLimits": {
+            "white": {
+              "min": 24,
+              "max": 780
+            },
+            "cream": {
+              "min": 24,
+              "max": 730
+            },
+            "standard_color": null,
+            "premium_color": {
+              "min": 24,
+              "max": 590
+            },
+            "groundwood": {
+              "min": 24,
+              "max": 812
+            }
+          }
+        }
+      ]
+    },
+    "hardcoverCaseLaminate": {
+      "minPages": 75,
+      "maxPages": 550,
+      "headbandMinPages": 121,
+      "spineBoardAllowanceIn": 0.189,
+      "wrapAllowanceIn": 0.591,
+      "hingeWidthIn": 0.394,
+      "hingeSafeClearanceIn": 0.125,
+      "boardOverhangTopBottomIn": 0.118,
+      "boardOverhangSideIn": 0.197,
+      "innerSafeMarginIn": 0.25,
+      "legacySafeZoneIn": 0.635,
+      "safeOuterInsetXIn": 1.038,
+      "safeOuterInsetYIn": 0.959,
+      "wrapWidthExtraIn": 1.576,
+      "wrapHeightExtraIn": 1.418,
+      "coverFormulas": {
+        "spineWidthIn": "pageCount * paperSpec.thicknessIn + 0.189",
+        "coverWidthIn": "(2 * trimWidthIn) + spineWidthIn + 1.576",
+        "coverHeightIn": "trimHeightIn + 1.418"
+      },
+      "barcodeBox": {
+        "widthIn": 2,
+        "heightIn": 1.2,
+        "bottomClearanceIn": 0.76,
+        "hingeClearanceIn": 0.25
+      },
+      "trimCount": 5,
+      "trims": [
+        {
+          "id": "5.5x8.5",
+          "label": "5.5 × 8.5 in",
+          "widthIn": 5.5,
+          "heightIn": 8.5,
+          "widthMm": 139.7,
+          "heightMm": 215.9,
+          "sizeClass": "regular",
+          "minPages": 75,
+          "maxPages": 550
+        },
+        {
+          "id": "6x9",
+          "label": "6 × 9 in",
+          "widthIn": 6,
+          "heightIn": 9,
+          "widthMm": 152.4,
+          "heightMm": 228.6,
+          "sizeClass": "regular",
+          "minPages": 75,
+          "maxPages": 550
+        },
+        {
+          "id": "6.14x9.21",
+          "label": "6.14 × 9.21 in",
+          "widthIn": 6.14,
+          "heightIn": 9.21,
+          "widthMm": 155.96,
+          "heightMm": 233.93,
+          "sizeClass": "large",
+          "minPages": 75,
+          "maxPages": 550
+        },
+        {
+          "id": "7x10",
+          "label": "7 × 10 in",
+          "widthIn": 7,
+          "heightIn": 10,
+          "widthMm": 177.8,
+          "heightMm": 254,
+          "sizeClass": "large",
+          "minPages": 75,
+          "maxPages": 550
+        },
+        {
+          "id": "8.25x11",
+          "label": "8.25 × 11 in",
+          "widthIn": 8.25,
+          "heightIn": 11,
+          "widthMm": 209.55,
+          "heightMm": 279.4,
+          "sizeClass": "large",
+          "minPages": 75,
+          "maxPages": 550
+        }
+      ]
+    },
+    "paperStocks": [
+      {
+        "id": "white",
+        "label": "White Paper (B&W)",
+        "inkCategory": "bw",
+        "thicknessIn": 0.002252,
+        "thicknessMm": 0.0572,
+        "defaultMinPages": 24,
+        "defaultMaxPages": 828,
+        "hardcoverSupported": true
+      },
+      {
+        "id": "cream",
+        "label": "Cream Paper (B&W)",
+        "inkCategory": "bw",
+        "thicknessIn": 0.0025,
+        "thicknessMm": 0.0635,
+        "defaultMinPages": 24,
+        "defaultMaxPages": 776,
+        "hardcoverSupported": true
+      },
+      {
+        "id": "standard_color",
+        "label": "Standard Color (White)",
+        "inkCategory": "standard_color",
+        "thicknessIn": 0.002252,
+        "thicknessMm": 0.0572,
+        "defaultMinPages": 72,
+        "defaultMaxPages": 600,
+        "hardcoverSupported": false
+      },
+      {
+        "id": "premium_color",
+        "label": "Premium Color (White)",
+        "inkCategory": "premium_color",
+        "thicknessIn": 0.002347,
+        "thicknessMm": 0.0596,
+        "defaultMinPages": 24,
+        "defaultMaxPages": 828,
+        "hardcoverSupported": true
+      },
+      {
+        "id": "groundwood",
+        "label": "Groundwood Paper (B&W)",
+        "inkCategory": "bw",
+        "thicknessIn": 0.00235,
+        "thicknessMm": 0.0596,
+        "defaultMinPages": 24,
+        "defaultMaxPages": 812,
+        "hardcoverSupported": false
+      }
+    ],
+    "interiorGutterMargins": [
+      {
+        "minPages": 24,
+        "maxPages": 150,
+        "label": "24–150 pages",
+        "insideGutterIn": 0.375,
+        "outsideNoBleedIn": 0.25,
+        "outsideWithBleedIn": 0.375
+      },
+      {
+        "minPages": 151,
+        "maxPages": 300,
+        "label": "151–300 pages",
+        "insideGutterIn": 0.5,
+        "outsideNoBleedIn": 0.25,
+        "outsideWithBleedIn": 0.375
+      },
+      {
+        "minPages": 301,
+        "maxPages": 500,
+        "label": "301–500 pages",
+        "insideGutterIn": 0.625,
+        "outsideNoBleedIn": 0.25,
+        "outsideWithBleedIn": 0.375
+      },
+      {
+        "minPages": 501,
+        "maxPages": 700,
+        "label": "501–700 pages",
+        "insideGutterIn": 0.75,
+        "outsideNoBleedIn": 0.25,
+        "outsideWithBleedIn": 0.375
+      },
+      {
+        "minPages": 701,
+        "maxPages": 828,
+        "label": "701–828 pages",
+        "insideGutterIn": 0.875,
+        "outsideNoBleedIn": 0.25,
+        "outsideWithBleedIn": 0.375
+      }
+    ]
+  },
+  "kdpRoyaltiesAndLimits": {
+    "printRoyaltySplitEffectiveDate": "2025-06-10",
+    "ebook70CeilingEffectiveDate": "2026-07-07",
+    "printRoyaltyFormula": "Royalty = (RoyaltyRate * ListPrice) - PrintingCost",
+    "printExpandedDistributionRate": 0.4,
+    "printMarketplaces": [
+      {
+        "code": "US",
+        "domain": "amazon.com",
+        "label": "Amazon.com (US)",
+        "currency": "USD",
+        "symbol": "$",
+        "decimals": 2,
+        "pbThreshold50Max": 9.98,
+        "pbThreshold60Min": 9.99,
+        "hcThreshold50Max": 9.98,
+        "hcThreshold60Min": 9.99,
+        "maxListPrice": 250,
+        "hardcoverSupported": true,
+        "expandedDistributionSupported": true
+      },
+      {
+        "code": "EU",
+        "domain": "amazon.de",
+        "label": "Amazon EU (DE/FR/IT/ES/NL/IE/BE)",
+        "currency": "EUR",
+        "symbol": "€",
+        "decimals": 2,
+        "pbThreshold50Max": 9.98,
+        "pbThreshold60Min": 9.99,
+        "hcThreshold50Max": 9.98,
+        "hcThreshold60Min": 9.99,
+        "maxListPrice": 250,
+        "hardcoverSupported": true,
+        "expandedDistributionSupported": false
+      },
+      {
+        "code": "UK",
+        "domain": "amazon.co.uk",
+        "label": "Amazon.co.uk (UK)",
+        "currency": "GBP",
+        "symbol": "£",
+        "decimals": 2,
+        "pbThreshold50Max": 7.98,
+        "pbThreshold60Min": 7.99,
+        "hcThreshold50Max": 7.98,
+        "hcThreshold60Min": 7.99,
+        "maxListPrice": 250,
+        "hardcoverSupported": true,
+        "expandedDistributionSupported": true
+      },
+      {
+        "code": "CA",
+        "domain": "amazon.ca",
+        "label": "Amazon.ca (Canada)",
+        "currency": "CAD",
+        "symbol": "C$",
+        "decimals": 2,
+        "pbThreshold50Max": 13.98,
+        "pbThreshold60Min": 13.99,
+        "hcThreshold50Max": 13.98,
+        "hcThreshold60Min": 13.99,
+        "maxListPrice": 350,
+        "hardcoverSupported": false,
+        "expandedDistributionSupported": false
+      },
+      {
+        "code": "AU",
+        "domain": "amazon.com.au",
+        "label": "Amazon.com.au (Australia)",
+        "currency": "AUD",
+        "symbol": "A$",
+        "decimals": 2,
+        "pbThreshold50Max": 13.98,
+        "pbThreshold60Min": 13.99,
+        "hcThreshold50Max": 13.98,
+        "hcThreshold60Min": 13.99,
+        "maxListPrice": 350,
+        "hardcoverSupported": false,
+        "expandedDistributionSupported": false
+      },
+      {
+        "code": "JP",
+        "domain": "amazon.co.jp",
+        "label": "Amazon.co.jp (Japan)",
+        "currency": "JPY",
+        "symbol": "¥",
+        "decimals": 0,
+        "pbThreshold50Max": 999,
+        "pbThreshold60Min": 1000,
+        "hcThreshold50Max": 999,
+        "hcThreshold60Min": 1000,
+        "maxListPrice": 30000,
+        "hardcoverSupported": false,
+        "expandedDistributionSupported": false
+      },
+      {
+        "code": "PL",
+        "domain": "amazon.pl",
+        "label": "Amazon.pl (Poland)",
+        "currency": "PLN",
+        "symbol": "zł",
+        "decimals": 2,
+        "pbThreshold50Max": 39,
+        "pbThreshold60Min": 40,
+        "hcThreshold50Max": 39,
+        "hcThreshold60Min": 40,
+        "maxListPrice": 1200,
+        "hardcoverSupported": true,
+        "expandedDistributionSupported": false
+      },
+      {
+        "code": "SE",
+        "domain": "amazon.se",
+        "label": "Amazon.se (Sweden)",
+        "currency": "SEK",
+        "symbol": "kr",
+        "decimals": 2,
+        "pbThreshold50Max": 109,
+        "pbThreshold60Min": 110,
+        "hcThreshold50Max": 98,
+        "hcThreshold60Min": 99,
+        "maxListPrice": 2500,
+        "hardcoverSupported": true,
+        "expandedDistributionSupported": false
+      }
+    ],
+    "ebookMarketplaces": [
+      {
+        "code": "US",
+        "domain": "amazon.com",
+        "label": "Amazon.com (US)",
+        "currency": "USD",
+        "symbol": "$",
+        "decimals": 2,
+        "minListPrice": 0.99,
+        "maxListPrice": 200,
+        "min70Price": 2.99,
+        "max70Price": 12.99,
+        "previousMax70Price": 9.99,
+        "deliveryPerMb": 0.15
+      },
+      {
+        "code": "EU",
+        "domain": "amazon.de",
+        "label": "Amazon EU (DE/FR/IT/ES/NL)",
+        "currency": "EUR",
+        "symbol": "€",
+        "decimals": 2,
+        "minListPrice": 0.99,
+        "maxListPrice": 200,
+        "min70Price": 2.69,
+        "max70Price": 12.99,
+        "previousMax70Price": 9.99,
+        "deliveryPerMb": 0.12
+      },
+      {
+        "code": "UK",
+        "domain": "amazon.co.uk",
+        "label": "Amazon.co.uk (UK)",
+        "currency": "GBP",
+        "symbol": "£",
+        "decimals": 2,
+        "minListPrice": 0.77,
+        "maxListPrice": 200,
+        "min70Price": 1.77,
+        "max70Price": 12.99,
+        "previousMax70Price": 9.99,
+        "deliveryPerMb": 0.1
+      },
+      {
+        "code": "CA",
+        "domain": "amazon.ca",
+        "label": "Amazon.ca (Canada)",
+        "currency": "CAD",
+        "symbol": "C$",
+        "decimals": 2,
+        "minListPrice": 0.99,
+        "maxListPrice": 250,
+        "min70Price": 2.99,
+        "max70Price": 12.99,
+        "previousMax70Price": 9.99,
+        "deliveryPerMb": 0.15
+      },
+      {
+        "code": "AU",
+        "domain": "amazon.com.au",
+        "label": "Amazon.com.au (Australia)",
+        "currency": "AUD",
+        "symbol": "A$",
+        "decimals": 2,
+        "minListPrice": 0.99,
+        "maxListPrice": 250,
+        "min70Price": 3.99,
+        "max70Price": 15.99,
+        "deliveryPerMb": 0.15
+      },
+      {
+        "code": "JP",
+        "domain": "amazon.co.jp",
+        "label": "Amazon.co.jp (Japan)",
+        "currency": "JPY",
+        "symbol": "¥",
+        "decimals": 0,
+        "minListPrice": 99,
+        "maxListPrice": 20000,
+        "min70Price": 250,
+        "max70Price": 1650,
+        "deliveryPerMb": 1,
+        "zeroDeliveryAtOrAboveMb": 10
+      },
+      {
+        "code": "IN",
+        "domain": "amazon.in",
+        "label": "Amazon.in (India)",
+        "currency": "INR",
+        "symbol": "₹",
+        "decimals": 2,
+        "minListPrice": 49,
+        "maxListPrice": 10000,
+        "min70Price": 99,
+        "max70Price": 599,
+        "deliveryPerMb": 7
+      },
+      {
+        "code": "BR",
+        "domain": "amazon.com.br",
+        "label": "Amazon.com.br (Brazil)",
+        "currency": "BRL",
+        "symbol": "R$",
+        "decimals": 2,
+        "minListPrice": 1.99,
+        "maxListPrice": 400,
+        "min70Price": 5.99,
+        "max70Price": 31.99,
+        "deliveryPerMb": 0.3
+      },
+      {
+        "code": "MX",
+        "domain": "amazon.com.mx",
+        "label": "Amazon.com.mx (Mexico)",
+        "currency": "MXN",
+        "symbol": "MX$",
+        "decimals": 2,
+        "minListPrice": 19.99,
+        "maxListPrice": 2500,
+        "min70Price": 34.99,
+        "max70Price": 199.99,
+        "deliveryPerMb": 1
+      }
+    ],
+    "royaltyCliffBenchmarks": [
+      {
+        "id": "coloring-8.5x8.5-106p-white",
+        "label": "Bold & Easy Coloring Book (8.5 × 8.5 in, 106 pages, White B&W)",
+        "binding": "paperback",
+        "paperType": "white",
+        "trimWidthIn": 8.5,
+        "trimHeightIn": 8.5,
+        "pageCount": 106,
+        "marketplaces": {
+          "US": {
+            "available": true,
+            "currency": "USD",
+            "symbol": "$",
+            "printingCost": 2.84,
+            "isFlatTier": true,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 2.15,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 3.15,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 46.5
+          },
+          "EU": {
+            "available": true,
+            "currency": "EUR",
+            "symbol": "€",
+            "printingCost": 2.48,
+            "isFlatTier": true,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 2.51,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 3.51,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 39.8
+          },
+          "UK": {
+            "available": true,
+            "currency": "GBP",
+            "symbol": "£",
+            "printingCost": 2.15,
+            "isFlatTier": true,
+            "belowCliffPrice": 7.98,
+            "belowCliffRoyalty": 1.84,
+            "atCliffPrice": 7.99,
+            "atCliffRoyalty": 2.64,
+            "royaltyDelta": 0.8,
+            "royaltyJumpPct": 43.5
+          }
+        }
+      },
+      {
+        "id": "puzzle-8.5x11-108p-white",
+        "label": "Puzzle Book (8.5 × 11 in, 108 pages, White B&W)",
+        "binding": "paperback",
+        "paperType": "white",
+        "trimWidthIn": 8.5,
+        "trimHeightIn": 11,
+        "pageCount": 108,
+        "marketplaces": {
+          "US": {
+            "available": true,
+            "currency": "USD",
+            "symbol": "$",
+            "printingCost": 2.84,
+            "isFlatTier": true,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 2.15,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 3.15,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 46.5
+          },
+          "EU": {
+            "available": true,
+            "currency": "EUR",
+            "symbol": "€",
+            "printingCost": 2.48,
+            "isFlatTier": true,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 2.51,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 3.51,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 39.8
+          },
+          "UK": {
+            "available": true,
+            "currency": "GBP",
+            "symbol": "£",
+            "printingCost": 2.15,
+            "isFlatTier": true,
+            "belowCliffPrice": 7.98,
+            "belowCliffRoyalty": 1.84,
+            "atCliffPrice": 7.99,
+            "atCliffRoyalty": 2.64,
+            "royaltyDelta": 0.8,
+            "royaltyJumpPct": 43.5
+          }
+        }
+      },
+      {
+        "id": "trade-6x9-200p-cream",
+        "label": "Trade Paperback (6 × 9 in, 200 pages, Cream B&W)",
+        "binding": "paperback",
+        "paperType": "cream",
+        "trimWidthIn": 6,
+        "trimHeightIn": 9,
+        "pageCount": 200,
+        "marketplaces": {
+          "US": {
+            "available": true,
+            "currency": "USD",
+            "symbol": "$",
+            "printingCost": 3.4,
+            "isFlatTier": false,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 1.59,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 2.59,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 62.9
+          },
+          "EU": {
+            "available": true,
+            "currency": "EUR",
+            "symbol": "€",
+            "printingCost": 3.15,
+            "isFlatTier": false,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 1.84,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 2.84,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 54.3
+          },
+          "UK": {
+            "available": true,
+            "currency": "GBP",
+            "symbol": "£",
+            "printingCost": 2.85,
+            "isFlatTier": false,
+            "belowCliffPrice": 7.98,
+            "belowCliffRoyalty": 1.14,
+            "atCliffPrice": 7.99,
+            "atCliffRoyalty": 1.94,
+            "royaltyDelta": 0.8,
+            "royaltyJumpPct": 70.2
+          }
+        }
+      },
+      {
+        "id": "groundwood-6x9-200p",
+        "label": "Groundwood Paperback (6 × 9 in, 200 pages, May 2026 Groundwood)",
+        "binding": "paperback",
+        "paperType": "groundwood",
+        "trimWidthIn": 6,
+        "trimHeightIn": 9,
+        "pageCount": 200,
+        "marketplaces": {
+          "US": {
+            "available": true,
+            "currency": "USD",
+            "symbol": "$",
+            "printingCost": 3.28,
+            "isFlatTier": false,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 1.71,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 2.71,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 58.5
+          },
+          "EU": {
+            "available": true,
+            "currency": "EUR",
+            "symbol": "€",
+            "printingCost": 3.03,
+            "isFlatTier": false,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": 1.96,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": 2.96,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": 51
+          },
+          "UK": {
+            "available": true,
+            "currency": "GBP",
+            "symbol": "£",
+            "printingCost": 2.75,
+            "isFlatTier": false,
+            "belowCliffPrice": 7.98,
+            "belowCliffRoyalty": 1.24,
+            "atCliffPrice": 7.99,
+            "atCliffRoyalty": 2.04,
+            "royaltyDelta": 0.8,
+            "royaltyJumpPct": 64.5
+          }
+        }
+      },
+      {
+        "id": "hardcover-6x9-200p-white",
+        "label": "Case-Laminate Hardcover (6 × 9 in, 200 pages, White B&W)",
+        "binding": "hardcover",
+        "paperType": "white",
+        "trimWidthIn": 6,
+        "trimHeightIn": 9,
+        "pageCount": 200,
+        "marketplaces": {
+          "US": {
+            "available": true,
+            "currency": "USD",
+            "symbol": "$",
+            "printingCost": 8.05,
+            "isFlatTier": false,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": -3.06,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": -2.06,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": null
+          },
+          "EU": {
+            "available": true,
+            "currency": "EUR",
+            "symbol": "€",
+            "printingCost": 7.05,
+            "isFlatTier": false,
+            "belowCliffPrice": 9.98,
+            "belowCliffRoyalty": -2.06,
+            "atCliffPrice": 9.99,
+            "atCliffRoyalty": -1.06,
+            "royaltyDelta": 1,
+            "royaltyJumpPct": null
+          },
+          "UK": {
+            "available": true,
+            "currency": "GBP",
+            "symbol": "£",
+            "printingCost": 6.15,
+            "isFlatTier": false,
+            "belowCliffPrice": 7.98,
+            "belowCliffRoyalty": -2.16,
+            "atCliffPrice": 7.99,
+            "atCliffRoyalty": -1.36,
+            "royaltyDelta": 0.8,
+            "royaltyJumpPct": null
+          }
+        }
+      }
+    ],
+    "weeklyPublishingCap": {
+      "newTitlesCreatedPerFormatPerWeek": 2,
+      "newTitlesSubmittedPerFormatPerWeek": 2,
+      "formatsCountedSeparately": [
+        "ebook",
+        "paperback",
+        "hardcover"
+      ],
+      "resetScheduleUtc": "Sunday 00:00 UTC"
+    }
+  },
+  "ingramSparkReference": {
+    "pdfStandard": "PDF/X-1a:2001",
+    "outputConditionId": "CGATS TR 001",
+    "maxTotalAreaCoveragePct": 240,
+    "spineTextMinPages": 48,
+    "paperbackBleedIn": 0.125,
+    "hardcoverCasebound": {
+      "wrapAllowanceIn": 0.625,
+      "hingeWidthIn": 0.5,
+      "boardOverhangIn": 0.125,
+      "spineBoardAllowanceIn": 0.25
+    },
+    "barcodeBox": {
+      "widthIn": 1.75,
+      "heightIn": 1
+    },
+    "paperStocks": [
+      {
+        "id": "white",
+        "label": "50lb White (444 PPI)",
+        "shortLabel": "50lb White",
+        "ppi": 444,
+        "thicknessIn": 0.002252,
+        "thicknessMm": 0.0572,
+        "minPagesPb": 18,
+        "maxPagesPb": 1200,
+        "minPagesHc": 18,
+        "maxPagesHc": 840
+      },
+      {
+        "id": "cream",
+        "label": "50lb Crème (400 PPI)",
+        "shortLabel": "50lb Crème",
+        "ppi": 400,
+        "thicknessIn": 0.0025,
+        "thicknessMm": 0.0635,
+        "minPagesPb": 18,
+        "maxPagesPb": 1200,
+        "minPagesHc": 18,
+        "maxPagesHc": 840
+      },
+      {
+        "id": "standard_color",
+        "label": "50lb White Color (444 PPI)",
+        "shortLabel": "50lb Color",
+        "ppi": 444,
+        "thicknessIn": 0.002252,
+        "thicknessMm": 0.0572,
+        "minPagesPb": 18,
+        "maxPagesPb": 1200,
+        "minPagesHc": 18,
+        "maxPagesHc": 840
+      },
+      {
+        "id": "premium_color",
+        "label": "70lb White Color (426 PPI)",
+        "shortLabel": "70lb White Color",
+        "ppi": 426,
+        "thicknessIn": 0.002347,
+        "thicknessMm": 0.0596,
+        "minPagesPb": 18,
+        "maxPagesPb": 1200,
+        "minPagesHc": 18,
+        "maxPagesHc": 840
+      },
+      {
+        "id": "groundwood",
+        "label": "38lb Groundwood (425 PPI)",
+        "shortLabel": "38lb Groundwood",
+        "ppi": 425,
+        "thicknessIn": 0.00235,
+        "thicknessMm": 0.0597,
+        "minPagesPb": 18,
+        "maxPagesPb": 1200,
+        "minPagesHc": 18,
+        "maxPagesHc": 840
+      }
+    ]
+  }
+}

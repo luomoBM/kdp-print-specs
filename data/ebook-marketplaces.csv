@@ -1,0 +1,10 @@
+code,domain,label,currency,symbol,decimals,minListPrice,maxListPrice,min70Price,max70Price,previousMax70Price,deliveryPerMb,zeroDeliveryAtOrAboveMb
+US,amazon.com,Amazon.com (US),USD,$,2,0.99,200,2.99,12.99,9.99,0.15,
+EU,amazon.de,Amazon EU (DE/FR/IT/ES/NL),EUR,€,2,0.99,200,2.69,12.99,9.99,0.12,
+UK,amazon.co.uk,Amazon.co.uk (UK),GBP,£,2,0.77,200,1.77,12.99,9.99,0.1,
+CA,amazon.ca,Amazon.ca (Canada),CAD,C$,2,0.99,250,2.99,12.99,9.99,0.15,
+AU,amazon.com.au,Amazon.com.au (Australia),AUD,A$,2,0.99,250,3.99,15.99,,0.15,
+JP,amazon.co.jp,Amazon.co.jp (Japan),JPY,¥,0,99,20000,250,1650,,1,10
+IN,amazon.in,Amazon.in (India),INR,₹,2,49,10000,99,599,,7,
+BR,amazon.com.br,Amazon.com.br (Brazil),BRL,R$,2,1.99,400,5.99,31.99,,0.3,
+MX,amazon.com.mx,Amazon.com.mx (Mexico),MXN,MX$,2,19.99,2500,34.99,199.99,,1,
